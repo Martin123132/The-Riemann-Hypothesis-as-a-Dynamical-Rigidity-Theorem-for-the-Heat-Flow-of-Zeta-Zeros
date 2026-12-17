@@ -1,32 +1,23 @@
-# Company Ownership and Permission Notice
+# Ownership and licence scope
 
-Copyright (c) 2026 TWO HANDS NETWORK LTD. All rights reserved.
+Copyright (c) 2026 TWO HANDS NETWORK LTD. Project creator: Martin Ollett.
 
-Project creator: Martin Ollett.
+The [MIT License](LICENSE.md) covers the original project material in this
+revision to the extent that TWO HANDS NETWORK LTD owns or can license it.
+This includes the project's own software, manuscripts, documentation,
+diagrams, tests, certificates and protected compilations. The licence
+does not claim exclusive rights in mathematical facts, ideas or methods.
 
-**Company-owned protected material is proprietary, not open source.
-Prior written permission is required for licensed reuse, including
-non-commercial and academic reuse. Credit or attribution alone does not
-grant permission.**
+## Third-party material
 
-The controlling policy is [LICENSE.md](LICENSE.md),
-THN-RH-PERMISSION-ONLY-1.0, adopted 11 September 2026. It offers no general
-permission for copying, adaptation, redistribution, product integration, or
-AI training, fine-tuning, distillation, retrieval, or evaluation involving
-protected material. The Company reserves its available legal remedies for
-infringement or breach of an applicable agreement.
+Third-party code, adaptations, contributions, data and other material
+with separate terms retain those terms and notices. In particular, see
+[the upstream GPL notice](work/rh_compute/external/hardy_fastcode/resumable/COPYING.GPL-3.0.txt).
+The root MIT licence does not replace those terms. No endorsement is implied.
 
-The policy preserves existing valid licences, third-party rights, statutory
-exceptions and rights under applicable hosting agreements. It does not claim
-ownership of mathematical facts, ideas or methods. Public access does not
-make this a confidential repository or cancel GitHub platform rights.
+## Earlier versions
 
-Authorised reuse must follow its written permission, including the agreed
-Company and author attribution and retention of applicable notices.
-Permission requests for any purpose are described in
-[COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
-
-Historical licences and sealed evidence remain unchanged. See
-[LICENSING-HISTORY.md](LICENSING-HISTORY.md). This notice is not a claim of
-ownership over separately licensed third-party material or an assertion of
-infringement by any identified person or organisation.
+Historical and sealed files remain unchanged. Earlier project notices
+inside preserved records describe their original context; they do not add
+conditions to the current MIT grant. Existing valid grants and agreements
+are unaffected. See [licensing history](LICENSING-HISTORY.md).
